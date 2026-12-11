@@ -1,0 +1,3 @@
+SAFE DISCONNECT - Minecraft 1.21.11 - Fabric
+En el menu de pausa (Esc), al tocar Disconnect pide confirmacion ("Seguro que quieres salir?").
+El .jar sale como safe-disconnect-1.0.0.jar.

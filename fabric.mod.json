@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "safedisconnect",
+  "version": "1.0.0",
+  "name": "Safe Disconnect",
+  "description": "Asks for confirmation before disconnecting from the pause menu, so you don't leave a fight by accident.",
+  "authors": ["ukulib"],
+  "license": "MIT",
+  "icon": "assets/safedisconnect/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.safedisconnect.SafeDisconnectMod"]
+  },
+  "mixins": [
+    { "config": "safedisconnect.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
